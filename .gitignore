@@ -1,0 +1,28 @@
+/chrome-profile*/
+/chrome-history-copy.sqlite
+
+# Local validation screenshots and one-off debug captures.
+/workshop-*.png
+/responsive-*.png
+/level1-night-*.png
+/printer-*.png
+/acex-*.png
+/avatar-composite-debug.png
+
+# Generated/share/archive outputs.
+/3d-printing-workshop-game-share/
+/3d-printing-workshop-game-share.zip
+/_inspect_new_project_2_snapshot/
+/exports/
+
+# Earlier prototypes and separate quiz pages, not part of the current workshop game.
+/acex-induction.html
+/quiz.html
+/quiz.css
+/quiz.js
+
+# Source-generation scratch assets and maintenance scripts are kept local.
+/assets/avatar/
+/assets/models/*.stl
+/assets/models/*.gcode
+/tools/
