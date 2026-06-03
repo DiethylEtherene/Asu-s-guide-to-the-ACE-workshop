@@ -2,6 +2,14 @@
 
 Interactive browser-based induction game for the ACE 3D printing workflow.
 
+## Play Online
+
+After GitHub Pages is enabled for this repository, open:
+
+```text
+https://diethyletherene.github.io/Asu-s-guide-to-the-ACE-workshop/
+```
+
 ## Run Locally
 
 From this folder:
